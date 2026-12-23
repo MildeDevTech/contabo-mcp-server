@@ -40,6 +40,9 @@ const EXPECTED_TOOLS = [
   "contabo_list_dns_zones", "contabo_get_dns_zone", "contabo_create_dns_zone", "contabo_delete_dns_zone",
   "contabo_list_dns_records", "contabo_create_dns_record", "contabo_update_dns_record", "contabo_delete_dns_record",
   "contabo_list_ptr_records", "contabo_get_ptr_record", "contabo_set_ptr_record", "contabo_delete_ptr_record",
+  // vip / floating ips
+  "contabo_list_vips", "contabo_get_vip", "contabo_create_vip", "contabo_delete_vip",
+  "contabo_assign_vip_to_instance", "contabo_unassign_vip_from_instance",
 ];
 
 async function main() {
