@@ -19,6 +19,7 @@ import { registerFirewallTools } from "./tools/firewalls.js";
 import { registerDnsTools } from "./tools/dns.js";
 import { registerVipTools } from "./tools/vip.js";
 import { registerUserTools } from "./tools/users.js";
+import { registerAuditTools } from "./tools/audits.js";
 
 function createServer(): McpServer {
   const server = new McpServer({
@@ -39,6 +40,7 @@ function createServer(): McpServer {
   registerDnsTools(server);
   registerVipTools(server);
   registerUserTools(server);
+  registerAuditTools(server);
 
   return server;
 }

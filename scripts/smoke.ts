@@ -46,6 +46,8 @@ const EXPECTED_TOOLS = [
   // users & roles
   "contabo_list_users", "contabo_get_user", "contabo_create_user", "contabo_update_user", "contabo_delete_user",
   "contabo_list_roles", "contabo_get_role", "contabo_create_role", "contabo_update_role", "contabo_delete_role",
+  // audit logs
+  "contabo_list_audits",
 ];
 
 async function main() {
