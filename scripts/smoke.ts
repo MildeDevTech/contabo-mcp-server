@@ -43,6 +43,9 @@ const EXPECTED_TOOLS = [
   // vip / floating ips
   "contabo_list_vips", "contabo_get_vip", "contabo_create_vip", "contabo_delete_vip",
   "contabo_assign_vip_to_instance", "contabo_unassign_vip_from_instance",
+  // users & roles
+  "contabo_list_users", "contabo_get_user", "contabo_create_user", "contabo_update_user", "contabo_delete_user",
+  "contabo_list_roles", "contabo_get_role", "contabo_create_role", "contabo_update_role", "contabo_delete_role",
 ];
 
 async function main() {
